@@ -11,13 +11,13 @@ abstract class Type extends BaseObject
     /** @var string */
     protected $type;
 
-    public function __construct(string $title = null)
+    public function __construct(?string $title = null)
     {
         $this->setProperty('og', 'type', $this->type);
         $this->when($title)->title($title);
     }
 
-    public static function make(string $title = null)
+    public static function make(?string $title = null)
     {
         return new static($title);
     }
